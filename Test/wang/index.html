@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>练习刷题应用</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">练习刷题</div>
+            <ul class="nav-links">
+                <li><a href="#" id="home-link" class="active">首页</a></li>
+                <li><a href="#" id="practice-link">开始练习</a></li>
+                <li><a href="#" id="wrong-questions-link">错题本</a></li>
+                <li><a href="#" id="import-link">导入题库</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 首页内容 -->
+        <section id="home-section" class="section active">
+            <div class="container">
+                <h1>欢迎使用练习刷题应用</h1>
+                <p>导入您的题库，开始高效学习和练习</p>
+                <button id="start-practice-btn" class="btn-primary">开始练习</button>
+                <button id="import-btn" class="btn-secondary">导入题库</button>
+            </div>
+        </section>
+
+        <!-- 导入题库内容 -->
+        <section id="import-section" class="section">
+            <div class="container">
+                <h2>导入题库</h2>
+                <div class="import-form">
+                    <div class="file-upload">
+                        <label for="file-input">选择文件（支持JSON、CSV格式）</label>
+                        <input type="file" id="file-input" accept=".json,.csv">
+                    </div>
+                    <div id="file-info" class="file-info"></div>
+                    <button id="upload-btn" class="btn-primary">上传导入</button>
+                    <div id="import-status" class="status-message"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 练习内容 -->
+        <section id="practice-section" class="section">
+            <div class="container">
+                <div class="practice-header">
+                    <div class="timer" id="timer">00:00</div>
+                    <div class="question-progress">
+                        <span id="current-question">1</span>/<span id="total-questions">0</span>
+                    </div>
+                </div>
+
+                <div id="question-container" class="question-container">
+                    <h2 id="question-title"></h2>
+                    <div id="question-type" class="question-type-badge"></div>
+                    <div id="question-options"></div>
+                    <div id="explanation-section" class="explanation-section"></div>
+                </div>
+
+                <div class="practice-controls">
+                    <button id="prev-btn" class="btn-secondary" disabled>上一题</button>
+                    <button id="next-btn" class="btn-primary">下一题</button>
+                    <button id="submit-btn" class="btn-success">提交答案</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 错题本内容 -->
+        <section id="wrong-questions-section" class="section">
+            <div class="container">
+                <h2>错题本</h2>
+                <div id="wrong-questions-list" class="wrong-questions-list">
+                    <!-- 错题列表将通过JavaScript动态生成 -->
+                    <p class="empty-message">暂无错题记录</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 练习刷题应用 - 提升学习效率的好帮手</p>
+        </div>
+    </footer>
+
+    <!-- 模态框 -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="modal-body"></div>
+        <div id="modal-footer" class="modal-footer"></div>
+    </div>
+</div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/import.js"></script>
+    <script src="js/practice.js"></script>
+</body>
+</html>

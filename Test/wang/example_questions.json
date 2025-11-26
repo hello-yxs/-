@@ -1,0 +1,65 @@
+[
+    {
+        "id": "1",
+        "type": "single",
+        "title": "以下哪种语言是JavaScript的基础？",
+        "options": [
+            { "id": "A", "text": "Java" },
+            { "id": "B", "text": "C++" },
+            { "id": "C", "text": "C语言" },
+            { "id": "D", "text": "ECMAScript" }
+        ],
+        "answer": "D",
+        "explanation": "JavaScript是基于ECMAScript标准的编程语言。"
+    },
+    {
+        "id": "2",
+        "type": "multiple",
+        "title": "以下哪些是前端框架或库？（多选）",
+        "options": [
+            { "id": "A", "text": "React" },
+            { "id": "B", "text": "Django" },
+            { "id": "C", "text": "Vue" },
+            { "id": "D", "text": "Angular" }
+        ],
+        "answer": "ACD",
+        "explanation": "React、Vue和Angular都是前端框架或库，而Django是后端框架。"
+    },
+    {
+        "id": "3",
+        "type": "judgment",
+        "title": "HTML是一种编程语言。",
+        "options": [
+            { "id": "A", "text": "正确" },
+            { "id": "B", "text": "错误" }
+        ],
+        "answer": "B",
+        "explanation": "HTML是超文本标记语言，不是编程语言。"
+    },
+    {
+        "id": "4",
+        "type": "single",
+        "title": "CSS中，哪个属性用于改变元素的背景颜色？",
+        "options": [
+            { "id": "A", "text": "color" },
+            { "id": "B", "text": "background-color" },
+            { "id": "C", "text": "bgcolor" },
+            { "id": "D", "text": "background" }
+        ],
+        "answer": "B",
+        "explanation": "background-color属性专门用于设置元素的背景颜色。"
+    },
+    {
+        "id": "5",
+        "type": "single",
+        "title": "JavaScript中，下列哪个方法用于向数组末尾添加元素？",
+        "options": [
+            { "id": "A", "text": "push()" },
+            { "id": "B", "text": "pop()" },
+            { "id": "C", "text": "shift()" },
+            { "id": "D", "text": "unshift()" }
+        ],
+        "answer": "A",
+        "explanation": "push()方法用于向数组末尾添加一个或多个元素，并返回新的长度。"
+    }
+]

@@ -1,0 +1,4 @@
+id,type,title,optionA,optionB,optionC,optionD,answer,explanation
+1,single,以下哪种语言是JavaScript的基础？,Java,C++,C语言,ECMAScript,D,
+2,multiple,以下哪些是前端框架或库？（多选）,React,Django,Vue,Angular,ACD,
+3,judgment,HTML是一种编程语言。,正确,错误,,,B,
